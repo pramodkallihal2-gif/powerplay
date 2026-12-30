@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POWERPLAY | Cricket Tournament Simulator</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🏏 POWERPLAY</div>
+    <span class="tagline">Cricket Tournament Simulator</span>
+    <span id="serverStatus" class="status">Checking server…</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR TOURNAMENT. YOUR DYNASTY.</p>
+        <h1>Build your cricket legacy.</h1>
+        <p class="intro">A multiplayer IPL-style cricket tournament experience is taking shape.</p>
+        <a class="button" href="#franchises">Explore franchises</a>
+      </div>
+      <div class="hero-ball">🏏</div>
+    </section>
+    <section id="franchises" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE LEAGUE</p><h2>Franchises</h2></div>
+        <button id="refreshButton" class="secondary">Refresh</button>
+      </div>
+      <p id="franchiseMessage" class="muted">Loading franchises…</p>
+      <div id="franchiseGrid" class="grid"></div>
+    </section>
+    <footer>POWERPLAY · Development preview</footer>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>
